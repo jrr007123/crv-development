@@ -1,0 +1,13 @@
+{
+  "name": "crv-development",
+  "version": "1.0.0",
+  "description": "CRV Development - Houston Real Estate Development Website",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
